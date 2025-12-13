@@ -1,15 +1,35 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Built application files
+*.apk
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Build folder
+build/
+
+# Local configuration file (sdk path, api keys, etc.)
 local.properties
+
+# IDE files
+.idea/
+.gradle/
+*.iml
+
+# Google Services file (contains API keys)
+google-services.json
+app/google-services.json
+
+# Keystore files
+*.jks
+*.keystore
+
+# Crashlytics generated file
+com_crashlytics_export_strings.xml
+
+# Memory captures
+captures/
+*.hprof

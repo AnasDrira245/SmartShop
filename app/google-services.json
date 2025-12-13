@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "232034720902",
+    "project_id": "smartshop-35b8f",
+    "storage_bucket": "smartshop-35b8f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232034720902:android:60c239e6ed4f8a6d060507",
+        "android_client_info": {
+          "package_name": "com.example.smartshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl0b4aT8aHjtLn2ZisGaa2wBzy6FDxBo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232034720902:android:403203ef26bd3de6060507",
+        "android_client_info": {
+          "package_name": "com.example.smartshop_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl0b4aT8aHjtLn2ZisGaa2wBzy6FDxBo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
